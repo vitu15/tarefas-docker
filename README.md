@@ -93,7 +93,19 @@ DB_HOST=postgres_db é o nome do serviço do banco definido no Compose (rede int
 
 ## ▶️ Como executar
 
-Na raiz do projeto:
+🧩 Como clonar e executar o projeto
+
+1️⃣ Clone este repositório:
+
+git clone https://github.com/vitu15/tarefas-docker.git
+
+
+2️⃣ Acesse a pasta do projeto:
+
+cd tarefas-docker
+
+
+3️⃣ Suba todos os containers:
 
 ```docker compose up --build```  
 
